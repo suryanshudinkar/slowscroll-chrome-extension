@@ -45,4 +45,3 @@ For issues or feature requests, please open a GitHub issue.
 1. **SPA Reloads** — Single-page apps reload fully during delays (intentional)
 2. **Exact Domains** — Domain matching is explicit; subdomains are handled automatically
 3. **No Scroll Throttle (Yet)** — Current version only slows navigation, not feed scrolling
-4. **Chrome-Only** — Other browsers are untested but may work
